@@ -30,4 +30,4 @@ jobs:
         context: .
         file: ./Dockerfile
         push: true
-        tags: gppaiao/go_ci:${{github.ref_name}}
+        tags: gppaiao/go_ci:${{github.run_number}}
